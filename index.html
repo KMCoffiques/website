@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>All Things Color | Art & Painting Services</title>
+
+<style>
+:root {
+    --pink: #E6B5C4;
+    --green: #B0C7A7;
+    --blue: #C8CEE6;
+    --purple: #D0B1E0;
+    --cream: #fffaf5;
+    --dark: #28252b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: var(--cream);
+    color: var(--dark);
+}
+
+header {
+    background: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--green);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--pink);  
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #e9d5ff,
+        #fff0b3
+    );
+}
+
+.hero h1{
+    font-size: clamp(38px, 7vw, 65px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: var(--pink);
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card-image {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 15px;
+    display: block;
+    margin-bottom: 15px;
+}  
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--purple);
+}
+
+.card-icon {
+    font-size: 50px;
+}
+
+.calculator {
+    background: #f3e8ff;
+}
+
+.calculator-box {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    border: 2px solid #e9d5ff;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--purple);
+}
+
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f6;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.price {
+    font-size: 38px;
+    color: var(--purple);
+    font-weight: bold;
+}
+
+.note {
+    font-size: 13px;
+    color: #666;
+}
+
+.about {
+    text-align: center;
+    background: #fff0f6;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto; 
+    line-height: 1.8;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align:center;
+    padding: 30px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .calculator-box {
+        padding: 22px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header> 
+    <div class="logo"> All Things Color </div>
+
+    <nav> 
+        <a href="#home">Home</a>
+        <a href="#art">Artwork</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>\
+<main>
+
+<section class="hero" id="home">
+    <h1> Everything Looks Better With Color </h1>
+    <p>
+        Origional Artwork - Custom Murals - Window Painting
+    </p>
+    <a href="#calculator" class="btn">
+        Get a Price Estimate
+    </a>
+</section>
+
+<section id="art">
+    <h2 class="section-title">Original Artwork</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="IMG_1125.jpeg" alt="Original artwork" class="card-image">
+            <h3>Original Paintings</h3>
+            <p>Look at Some of my Previous Work</p>
+
+        </div>
+
+        <div class="card">
+            <img src="paintings2.gif" alt="Custom commission" class="card-image">
+            <h3>Commissions</h3>
+            <p>Personalized Artwork</p>
+        </div>
+
+        <div class="card">
+            <img src="uhoh.jpg" alt="Artwork for sale" class="card-image">
+            <h3>Pieces For Sale</h3>
+            <p>Explore available paintings</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title"> Painting Services</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="IMG_2390.jpeg" alt="Original painting by All Things Color" class="card-image">
+            <h3> Window Painting</h3>
+            <p>
+                Seasonal Designs for Buisnesses and Homes
+            </p>
+        </div>
+    
+        <div class="card">
+            <img src="IMG_2406.jpeg" alt="Original painting by All Things Color" class="card-image">
+            <h3>Wall Murals</h3>
+            <p>
+                Custom Murals for Homes and Buisnesses
+            </p>
+        </div>
+        <div class="card"> 
+            <img src="IMG_2404.jpeg" alt="Original painting by All Things Color" class="card-image">
+            <h3>Custom Projects</h3>
+            <p>
+                Have a Unique Idea? Reach out!
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="calculator" id="calculator">
+    <h2 class="section-title">
+        Price Calculator
+    </h2>
+
+    <div class="calculator-box">
+        <label for="service">Painting Service</label>
+        <select id="service">
+            <option value="window"> Window Painting</option>
+            <option value="wall"> Wall Mural</option>
+        </select>
+
+        <label for="width"> Width (feet)</label>
+        <input
+            type="number"
+            id="width"
+            min="0.1"
+            max="600"
+            step="0.1"
+            value="4"
+        >
+        <label for="height">Height (feet)</label>
+            <input
+            type="number"
+            id="height"
+            min="0.1"
+            max="600"
+            step="0.1"
+            value="4"
+>
+
+        <label for="detail"> Design Complextity</label>
+        <select id="detail">
+            <option value="1">Simple Design</option>
+            <option value="1.5">Medium Detail</option>
+            <option value="2"> Highly Detailed</option>
+        </select>
+
+        <button
+            class="btn" 
+            id="calculatebutton" 
+            type="button" 
+            style="width:100%; margin-top:25px;" >
+            Calculate Price
+
+        </button>
+
+        <div class="result" aria-live="polite">
+            <p> Estimated Project Price</p>
+            <div class="price" id="price">
+                $0.00
+            </div>
+            <p id="details"></p>
+            <p class="note">
+                This is an estimate only. Final pricing may vary based on materials, travel, and project requirements.
+             </p>
+        </div>
+        </div>
+    </section>
+
+<section class="about" id="about">
+    <h2 class="section-title">
+        About All Things Color - Kaylee
+    </h2>
+    <p>
+        All Things Color is a student run buisness dedicated to brining imagination to life.
+
+        From origional paintings to custom wall murals, every project is an opportunity to make the world more colorful!
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">
+        Let's Work Together & Create Something!
+    </h2>
+    <p>
+        Intrested in a painting or custom projects?
+    </p>
+
+    <p>
+        Contact me to discuss your idea and request a quote!
+    </p>
+    <a href="mailto:kayleemarrone00@gmail.com" class="btn">
+        Email for a Quote or Other Questions, or Contact me at 732-288-4272
+    </a>
+
+</section>
+</main>
+
+<footer>
+    <p>
+          © All Things Color
+    </p>
+</footer>
+
+//Pricing Calculation
+<script> 
+
+const PRICING = {
+    window: {
+        rate: 8,
+        minimum: 75
+    },
+
+    wall: {
+        rate: 15,
+        minimum: 120
+    }
+};
+
+function calculateprice() {
+    const service=
+    document.getElementById("service").value;
+    const widthinput=
+    document.getElementById("width");
+    const heightinput=
+    document.getElementById("height");
+
+    const width = Number(widthinput.value);
+    const height = Number(heightinput.value);
+    const detail = Number(
+        document.getElementById("detail").value
+    );
+
+    const pricedisplay =
+    document.getElementById("price");
+    const detailsdisplay =
+    document.getElementById("details");
+
+    //Validation
+    if(
+        widthinput.value.trim() === "" ||
+        heightinput.value.trim() === "" ||
+        !Number.isFinite(width) ||
+        !Number.isFinite(height) ||
+        width <= 0 ||
+        height <= 0 ||
+        width > 600 ||
+        height > 600
+    ) {
+        pricedisplay.textContent="Invalid Input";
+        detailsdisplay.textContent=
+        "Please enter a valid dimension up to 600 feet.";
+
+        return;
+    }
+
+    const area = width * height;
+    const pricing = PRICING[service];
+    const baseprice = area * pricing.rate;
+    const adjustedprice = baseprice * detail;
+    const total = Math.max(
+        pricing.minimum,
+        adjustedprice
+    );
+
+    pricedisplay.textContent=
+        total.toLocaleString("en-US", {
+            style: "currency",
+            currency: "USD"
+    });
+
+    detailsdisplay.textContent=
+    area.toFixed(1) + " sqare feet";
+}
+
+document
+    .getElementById("calculatebutton")
+    .addEventListener("click", calculateprice);
+
+calculateprice();
+</script>
+</body>
+</html>
